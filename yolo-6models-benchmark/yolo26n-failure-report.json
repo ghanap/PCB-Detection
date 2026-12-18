@@ -1,0 +1,571 @@
+{
+  "misclassifications": {
+    "Cap4 -> Resistor": 5,
+    "Resistor -> Transformer": 3
+  },
+  "missed_detections": {
+    "Resistor": 2,
+    "Cap3": 1,
+    "MOSFET": 2,
+    "Cap2": 3,
+    "Cap4": 1
+  },
+  "false_positives": {
+    "Cap2": 19,
+    "Cap4": 11,
+    "Cap1": 8,
+    "Transformer": 27,
+    "Mov": 9,
+    "Cap3": 5,
+    "MOSFET": 14,
+    "Resistor": 16
+  },
+  "per_image_failures": [
+    {
+      "file": "VID202106071444271-36_jpg.rf.48fdf3171f6547f8e6b29a6a231b7fa1.jpg",
+      "issues": [
+        "Resistor \u2192 missed (no detection)"
+      ]
+    },
+    {
+      "file": "VID202106071444271-18_jpg.rf.7d3da27566ec4b42256218cd9860937d.jpg",
+      "issues": [
+        "Cap2 \u2192 false positive (not actually there)"
+      ]
+    },
+    {
+      "file": "VID202106071443181-132_jpg.rf.b2b532244959e3e1d95d6d380c9de6ad.jpg",
+      "issues": [
+        "Cap4 \u2192 false positive (not actually there)",
+        "Cap1 \u2192 false positive (not actually there)",
+        "Transformer \u2192 false positive (not actually there)",
+        "Mov \u2192 false positive (not actually there)",
+        "Cap3 \u2192 false positive (not actually there)",
+        "MOSFET \u2192 false positive (not actually there)",
+        "Transformer \u2192 false positive (not actually there)",
+        "Resistor \u2192 false positive (not actually there)",
+        "Cap2 \u2192 false positive (not actually there)"
+      ]
+    },
+    {
+      "file": "VID202106071444271-66_jpg.rf.fb0bf4b566be8381b06e153a54617528.jpg",
+      "issues": [
+        "Cap4 \u2192 false positive (not actually there)"
+      ]
+    },
+    {
+      "file": "VID202106071444271-36_jpg.rf.a1788ea6cc5340baa994e1e6edbf38d3.jpg",
+      "issues": [
+        "Cap4 \u2192 false positive (not actually there)",
+        "Resistor \u2192 false positive (not actually there)",
+        "Cap1 \u2192 false positive (not actually there)"
+      ]
+    },
+    {
+      "file": "VID202106071444071-72_jpg.rf.54bb4486f95a8a9cadc4dddf8bd5cfd4.jpg",
+      "issues": [
+        "Mov \u2192 false positive (not actually there)"
+      ]
+    },
+    {
+      "file": "VID202106071443431-12_jpg.rf.9d73e2bc716d144f319c7926be7da3c1.jpg",
+      "issues": [
+        "Mov \u2192 false positive (not actually there)"
+      ]
+    },
+    {
+      "file": "VID202106071443181-78_jpg.rf.3e5ae06e14f744353e2184cc2f07d802.jpg",
+      "issues": [
+        "Resistor \u2192 false positive (not actually there)"
+      ]
+    },
+    {
+      "file": "VID202106071444071-0_jpg.rf.db63f119b7f921a908bcc1b090e96b0f.jpg",
+      "issues": [
+        "Cap3 \u2192 false positive (not actually there)"
+      ]
+    },
+    {
+      "file": "VID202106071443181-120_jpg.rf.80b2037d8768b50fe13a8a63bee50957.jpg",
+      "issues": [
+        "Mov \u2192 false positive (not actually there)",
+        "Cap4 \u2192 false positive (not actually there)"
+      ]
+    },
+    {
+      "file": "VID202106071444071-72_jpg.rf.0b77f20c70b141f2cd8b5249bbbfc46f.jpg",
+      "issues": [
+        "Cap4 \u2192 false positive (not actually there)"
+      ]
+    },
+    {
+      "file": "VID202106071444271-0_jpg.rf.18dec3f5657188ce476814758e161c8d.jpg",
+      "issues": [
+        "Cap4 \u2192 mistaken for Resistor"
+      ]
+    },
+    {
+      "file": "VID202106071443431-132_jpg.rf.a7885557032be869c4d8bb62c6592694.jpg",
+      "issues": [
+        "Cap2 \u2192 false positive (not actually there)"
+      ]
+    },
+    {
+      "file": "VID202106071444271-54_jpg.rf.4f596f34aa4cab0e7c46d08b23b63663.jpg",
+      "issues": [
+        "Cap3 \u2192 missed (no detection)"
+      ]
+    },
+    {
+      "file": "VID202106071443181-108_jpg.rf.65a6c91efb1629918b69ba5eb6da66f3.jpg",
+      "issues": [
+        "Resistor \u2192 mistaken for Transformer"
+      ]
+    },
+    {
+      "file": "VID202106071443431-138_jpg.rf.aefd2db48316375a9cace3e316c1e443.jpg",
+      "issues": [
+        "MOSFET \u2192 false positive (not actually there)"
+      ]
+    },
+    {
+      "file": "VID202106071443181-90_jpg.rf.197fab3be2dc4919d56d9fefb32b4ea6.jpg",
+      "issues": [
+        "Mov \u2192 false positive (not actually there)"
+      ]
+    },
+    {
+      "file": "VID202106071443431-102_jpg.rf.a32d6a90b6677fd5c4c80dd7765ce652.jpg",
+      "issues": [
+        "Mov \u2192 false positive (not actually there)"
+      ]
+    },
+    {
+      "file": "VID202106071444271-18_jpg.rf.0d1bc6f872a7e7d1d1fe7d1d68c72005.jpg",
+      "issues": [
+        "MOSFET \u2192 false positive (not actually there)"
+      ]
+    },
+    {
+      "file": "VID202106071443431-18_jpg.rf.8e9667a765cc39f4e0e1825fb51ee1c1.jpg",
+      "issues": [
+        "Transformer \u2192 false positive (not actually there)"
+      ]
+    },
+    {
+      "file": "VID202106071444271-0_jpg.rf.da0aae2f37fad29495dc284fe67e4875.jpg",
+      "issues": [
+        "Cap4 \u2192 mistaken for Resistor"
+      ]
+    },
+    {
+      "file": "VID202106071444071-18_jpg.rf.30c9c822182f4a1279e3b52f2f89039c.jpg",
+      "issues": [
+        "MOSFET \u2192 false positive (not actually there)"
+      ]
+    },
+    {
+      "file": "VID202106071444071-90_jpg.rf.143d15a47927ba7b6aefc839bf449a8a.jpg",
+      "issues": [
+        "MOSFET \u2192 false positive (not actually there)"
+      ]
+    },
+    {
+      "file": "VID202106071443431-54_jpg.rf.e96d6b7d483ba446cef8468d39a3b7e7.jpg",
+      "issues": [
+        "Cap2 \u2192 false positive (not actually there)",
+        "Cap3 \u2192 false positive (not actually there)"
+      ]
+    },
+    {
+      "file": "VID202106071444071-72_jpg.rf.a8f03d88eb4a53c7e30d4b9779798a5f.jpg",
+      "issues": [
+        "MOSFET \u2192 missed (no detection)"
+      ]
+    },
+    {
+      "file": "VID202106071444071-60_jpg.rf.0c7fe2ed96f47ec6216a79123a252b62.jpg",
+      "issues": [
+        "Cap2 \u2192 false positive (not actually there)"
+      ]
+    },
+    {
+      "file": "VID202106071444271-18_jpg.rf.a4c588c81c4fdb622d0b8342515a68be.jpg",
+      "issues": [
+        "MOSFET \u2192 false positive (not actually there)",
+        "Transformer \u2192 false positive (not actually there)"
+      ]
+    },
+    {
+      "file": "VID202106071444071-18_jpg.rf.b3d856ab597907bb26491ed63fec62be.jpg",
+      "issues": [
+        "Cap2 \u2192 false positive (not actually there)"
+      ]
+    },
+    {
+      "file": "VID202106071444271-24_jpg.rf.197feeb164f08bbd9f30d95a9c965e1e.jpg",
+      "issues": [
+        "MOSFET \u2192 false positive (not actually there)"
+      ]
+    },
+    {
+      "file": "VID202106071443431-102_jpg.rf.85b0415edc3dbb149b03458871a40217.jpg",
+      "issues": [
+        "Cap4 \u2192 false positive (not actually there)"
+      ]
+    },
+    {
+      "file": "VID202106071443431-114_jpg.rf.a01a57bc21f23bd0052e537b962dc212.jpg",
+      "issues": [
+        "Cap2 \u2192 false positive (not actually there)"
+      ]
+    },
+    {
+      "file": "VID202106071443181-150_jpg.rf.4feda6644b3cb407f358f52a37b9f836.jpg",
+      "issues": [
+        "Transformer \u2192 false positive (not actually there)"
+      ]
+    },
+    {
+      "file": "VID202106071444071-54_jpg.rf.9cc170281954ce9a0de81655ba82b548.jpg",
+      "issues": [
+        "MOSFET \u2192 false positive (not actually there)",
+        "Cap1 \u2192 false positive (not actually there)"
+      ]
+    },
+    {
+      "file": "VID202106071443181-60_jpg.rf.1c2380d5ec0d09e8b7d13f04eca246a3.jpg",
+      "issues": [
+        "Cap2 \u2192 false positive (not actually there)"
+      ]
+    },
+    {
+      "file": "VID202106071443431-24_jpg.rf.a39eb8bf1e4c10be310747a37a6c0703.jpg",
+      "issues": [
+        "Transformer \u2192 false positive (not actually there)"
+      ]
+    },
+    {
+      "file": "VID202106071443431-60_jpg.rf.b8411477c2b70f2b10e66ba86f03c2ed.jpg",
+      "issues": [
+        "Transformer \u2192 false positive (not actually there)"
+      ]
+    },
+    {
+      "file": "VID202106071444271-48_jpg.rf.35c2d58d653dc125e283c226312c55a5.jpg",
+      "issues": [
+        "Cap4 \u2192 mistaken for Resistor",
+        "Transformer \u2192 false positive (not actually there)"
+      ]
+    },
+    {
+      "file": "VID202106071443181-114_jpg.rf.1807a61dbc88b7c78fdcfb270a218105.jpg",
+      "issues": [
+        "Cap2 \u2192 missed (no detection)",
+        "Cap4 \u2192 false positive (not actually there)"
+      ]
+    },
+    {
+      "file": "VID202106071443181-66_jpg.rf.57d8de8f660d09aeca6b893149b44f2b.jpg",
+      "issues": [
+        "Cap1 \u2192 false positive (not actually there)"
+      ]
+    },
+    {
+      "file": "VID202106071443431-96_jpg.rf.2d479255a979e60b4a8bd7fd1411627c.jpg",
+      "issues": [
+        "Transformer \u2192 false positive (not actually there)"
+      ]
+    },
+    {
+      "file": "VID202106071443181-78_jpg.rf.08d569bd9735123e5577ec15f3020bd5.jpg",
+      "issues": [
+        "Cap4 \u2192 false positive (not actually there)"
+      ]
+    },
+    {
+      "file": "VID202106071444271-48_jpg.rf.31871b9be4f705a4df46cd407b158706.jpg",
+      "issues": [
+        "Cap4 \u2192 missed (no detection)"
+      ]
+    },
+    {
+      "file": "VID202106071444071-24_jpg.rf.fd7b47980ecaa3ac79d215af292a20d6.jpg",
+      "issues": [
+        "Cap2 \u2192 false positive (not actually there)"
+      ]
+    },
+    {
+      "file": "VID202106071443181-108_jpg.rf.50aff86ff16e6db4afc24b918191f473.jpg",
+      "issues": [
+        "Resistor \u2192 mistaken for Transformer"
+      ]
+    },
+    {
+      "file": "VID202106071443181-132_jpg.rf.d8fb5d4f850d3cf351c37b81d20f8b03.jpg",
+      "issues": [
+        "MOSFET \u2192 false positive (not actually there)",
+        "Cap2 \u2192 false positive (not actually there)",
+        "Cap1 \u2192 false positive (not actually there)",
+        "Cap4 \u2192 false positive (not actually there)",
+        "Mov \u2192 false positive (not actually there)",
+        "Transformer \u2192 false positive (not actually there)",
+        "Cap3 \u2192 false positive (not actually there)",
+        "Transformer \u2192 false positive (not actually there)",
+        "Resistor \u2192 false positive (not actually there)"
+      ]
+    },
+    {
+      "file": "VID202106071444071-84_jpg.rf.6835334f4d7990f8d5fafadb649dcda6.jpg",
+      "issues": [
+        "Resistor \u2192 missed (no detection)"
+      ]
+    },
+    {
+      "file": "VID202106071443181-132_jpg.rf.54bbf28fbac890737dc44ae7d2dac19f.jpg",
+      "issues": [
+        "Mov \u2192 false positive (not actually there)",
+        "Transformer \u2192 false positive (not actually there)",
+        "Cap1 \u2192 false positive (not actually there)",
+        "MOSFET \u2192 false positive (not actually there)",
+        "Cap2 \u2192 false positive (not actually there)",
+        "Transformer \u2192 false positive (not actually there)",
+        "Cap3 \u2192 false positive (not actually there)",
+        "Cap4 \u2192 false positive (not actually there)",
+        "Resistor \u2192 false positive (not actually there)",
+        "Resistor \u2192 false positive (not actually there)"
+      ]
+    },
+    {
+      "file": "VID202106071444271-30_jpg.rf.2f347c15371a99a6a3d886b090897a61.jpg",
+      "issues": [
+        "Resistor \u2192 false positive (not actually there)"
+      ]
+    },
+    {
+      "file": "VID202106071443181-120_jpg.rf.81dc58f9b2f1f629950852af56136cc4.jpg",
+      "issues": [
+        "MOSFET \u2192 missed (no detection)"
+      ]
+    },
+    {
+      "file": "VID202106071444071-12_jpg.rf.705261d03b8dc3a2d4343423cf0bf71a.jpg",
+      "issues": [
+        "Cap2 \u2192 false positive (not actually there)",
+        "Resistor \u2192 false positive (not actually there)"
+      ]
+    },
+    {
+      "file": "VID202106071443181-102_jpg.rf.1e3457a8b7e4c1f9962bcf2dfceb4334.jpg",
+      "issues": [
+        "Transformer \u2192 false positive (not actually there)"
+      ]
+    },
+    {
+      "file": "VID202106071443431-36_jpg.rf.d5cda7f72a488963768df57c0226cdc8.jpg",
+      "issues": [
+        "Resistor \u2192 false positive (not actually there)",
+        "Transformer \u2192 false positive (not actually there)"
+      ]
+    },
+    {
+      "file": "VID202106071443431-48_jpg.rf.7dd612e8b55bd4a6281db274442361d0.jpg",
+      "issues": [
+        "Transformer \u2192 false positive (not actually there)",
+        "Cap2 \u2192 false positive (not actually there)",
+        "Cap1 \u2192 false positive (not actually there)"
+      ]
+    },
+    {
+      "file": "VID202106071443181-96_jpg.rf.ca942783221ec2c5b4735054754553cc.jpg",
+      "issues": [
+        "Cap2 \u2192 false positive (not actually there)"
+      ]
+    },
+    {
+      "file": "VID202106071444071-108_jpg.rf.a6f355d589ed9fa678840b30f6d76d51.jpg",
+      "issues": [
+        "Mov \u2192 false positive (not actually there)"
+      ]
+    },
+    {
+      "file": "VID202106071444271-48_jpg.rf.16b9e1bd791360771f6597dd8891d5b5.jpg",
+      "issues": [
+        "Cap4 \u2192 mistaken for Resistor",
+        "Resistor \u2192 false positive (not actually there)"
+      ]
+    },
+    {
+      "file": "VID202106071443181-42_jpg.rf.4d7c5e59896590f1d74876e12c93fcf1.jpg",
+      "issues": [
+        "Cap4 \u2192 false positive (not actually there)"
+      ]
+    },
+    {
+      "file": "VID202106071444271-6_jpg.rf.c1b7f2227ef36daaa45c71564743a7b9.jpg",
+      "issues": [
+        "Cap2 \u2192 false positive (not actually there)"
+      ]
+    },
+    {
+      "file": "VID202106071444071-78_jpg.rf.379d3608c34b81a56a3c4e90d916c12d.jpg",
+      "issues": [
+        "Cap2 \u2192 missed (no detection)"
+      ]
+    },
+    {
+      "file": "VID202106071444071-102_jpg.rf.423d7b0d7debd446324f9edd3673b3a8.jpg",
+      "issues": [
+        "Transformer \u2192 false positive (not actually there)"
+      ]
+    },
+    {
+      "file": "VID202106071444271-36_jpg.rf.0ca413b830122e28fb393401757df908.jpg",
+      "issues": [
+        "Transformer \u2192 false positive (not actually there)",
+        "Resistor \u2192 false positive (not actually there)"
+      ]
+    },
+    {
+      "file": "VID202106071443431-78_jpg.rf.eeadf26781851f45f9417e091bea4256.jpg",
+      "issues": [
+        "Resistor \u2192 false positive (not actually there)"
+      ]
+    },
+    {
+      "file": "VID202106071443181-90_jpg.rf.54920a47753cb7373c7f79b9577d76a8.jpg",
+      "issues": [
+        "Transformer \u2192 false positive (not actually there)"
+      ]
+    },
+    {
+      "file": "VID202106071443181-138_jpg.rf.0d5660522a09a8bfa79eecc9c37b2e64.jpg",
+      "issues": [
+        "Cap2 \u2192 false positive (not actually there)"
+      ]
+    },
+    {
+      "file": "VID202106071443431-48_jpg.rf.f740bcd8d3fc4fbfca52a65dc6902489.jpg",
+      "issues": [
+        "Transformer \u2192 false positive (not actually there)"
+      ]
+    },
+    {
+      "file": "VID202106071443431-144_jpg.rf.c152910bc46f66af41698e4f653d080d.jpg",
+      "issues": [
+        "Transformer \u2192 false positive (not actually there)",
+        "MOSFET \u2192 false positive (not actually there)"
+      ]
+    },
+    {
+      "file": "VID202106071444071-78_jpg.rf.e3f00f2d9085d226402881ff91942783.jpg",
+      "issues": [
+        "MOSFET \u2192 false positive (not actually there)"
+      ]
+    },
+    {
+      "file": "VID202106071443181-84_jpg.rf.30bdb7e1b3037a8aedbbab700c63cf14.jpg",
+      "issues": [
+        "Resistor \u2192 false positive (not actually there)"
+      ]
+    },
+    {
+      "file": "VID202106071443181-108_jpg.rf.608a665e047ab1da16872cfff93a85b7.jpg",
+      "issues": [
+        "Resistor \u2192 mistaken for Transformer"
+      ]
+    },
+    {
+      "file": "VID202106071443431-48_jpg.rf.30c063d371ee8859729f864f89bc6ff0.jpg",
+      "issues": [
+        "Transformer \u2192 false positive (not actually there)"
+      ]
+    },
+    {
+      "file": "VID202106071444271-30_jpg.rf.f65d9808919fc8ec05f68db299a622b5.jpg",
+      "issues": [
+        "Resistor \u2192 false positive (not actually there)"
+      ]
+    },
+    {
+      "file": "VID202106071444071-78_jpg.rf.3e9801a7bce366c5bbb9ed957267ee27.jpg",
+      "issues": [
+        "Resistor \u2192 false positive (not actually there)",
+        "MOSFET \u2192 false positive (not actually there)"
+      ]
+    },
+    {
+      "file": "VID202106071443431-138_jpg.rf.74668482766764fe0495270e097fceda.jpg",
+      "issues": [
+        "Cap2 \u2192 missed (no detection)"
+      ]
+    },
+    {
+      "file": "VID202106071443181-54_jpg.rf.a72362bd944aa5fee73846a9d09c69dc.jpg",
+      "issues": [
+        "Transformer \u2192 false positive (not actually there)"
+      ]
+    },
+    {
+      "file": "VID202106071443181-150_jpg.rf.a168c276d9b14f6e9209d8e2d6840b59.jpg",
+      "issues": [
+        "Transformer \u2192 false positive (not actually there)"
+      ]
+    },
+    {
+      "file": "VID202106071443431-60_jpg.rf.85023f82e48526edbc32f4a4c4750d9e.jpg",
+      "issues": [
+        "Transformer \u2192 false positive (not actually there)",
+        "Cap2 \u2192 false positive (not actually there)"
+      ]
+    },
+    {
+      "file": "VID202106071443431-60_jpg.rf.1e50ec666e18c342e7baacc301e01c51.jpg",
+      "issues": [
+        "Transformer \u2192 false positive (not actually there)"
+      ]
+    },
+    {
+      "file": "VID202106071444271-66_jpg.rf.0d0d62667be8f29429c0caec4c592cab.jpg",
+      "issues": [
+        "MOSFET \u2192 false positive (not actually there)"
+      ]
+    },
+    {
+      "file": "VID202106071443181-96_jpg.rf.84b52280ed170a55d2f1bff5ed4faf57.jpg",
+      "issues": [
+        "Resistor \u2192 false positive (not actually there)"
+      ]
+    },
+    {
+      "file": "VID202106071444071-24_jpg.rf.d189f830c4b143e43f97dcf47a32ea4a.jpg",
+      "issues": [
+        "Cap2 \u2192 false positive (not actually there)"
+      ]
+    },
+    {
+      "file": "VID202106071444271-0_jpg.rf.f007411c25a25611761121787b7def07.jpg",
+      "issues": [
+        "Cap4 \u2192 mistaken for Resistor"
+      ]
+    },
+    {
+      "file": "VID202106071444071-96_jpg.rf.d8dddf048ed5ec96ecdcddfd2eea0616.jpg",
+      "issues": [
+        "Cap1 \u2192 false positive (not actually there)"
+      ]
+    },
+    {
+      "file": "VID202106071444071-12_jpg.rf.5d5a69efc7363d94dd3406ef481627a1.jpg",
+      "issues": [
+        "Transformer \u2192 false positive (not actually there)"
+      ]
+    },
+    {
+      "file": "VID202106071444071-0_jpg.rf.1197fa54d5b1cca62e81cc903477004d.jpg",
+      "issues": [
+        "Cap2 \u2192 false positive (not actually there)"
+      ]
+    }
+  ]
+}
