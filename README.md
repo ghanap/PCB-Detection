@@ -21,6 +21,9 @@ PCB-Detection/
 │   ├── wacv_arduino_sam_points.csv
 │   └── wacv_arduino_sam_points.xlsx
 │
+├── yolo-6models-benchmark/ # July 6-model nano YOLO benchmark (YOLOv8n..YOLO26n)
+├── four-pipeline-benchmark/# 4-pipeline YOLO vs SAM training/eval plots & metrics
+│
 ├── README.md               # Documentation
 └── .gitignore
 ```
